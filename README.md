@@ -1,51 +1,37 @@
 <h1>Foo Rui Qin</h1>
 
-<p>I’m a computer science student at DigiPen/SIT, mainly working in C/C++. I’ve led a game engine team and built transaction-safe backend features, combining systems programming with the attention to calculations and record accuracy I developed through my previous studies in accountancy and finance.</p>
-<p>Seeking software engineering internships from May 2027.</p>
+<p>I’m a third-year computer science student at DigiPen/SIT with a background in accountancy and finance. As a teaching assistant, I spent two trimesters helping students debug C and C++ programs.</p>
+
+<p>I enjoy understanding how systems work, investigating unexpected behaviour and improving performance. I’m currently working on <a href="https://foo-rq.github.io/spatia.html">Spatia</a>, a browser-based editor for 3D exhibitions.</p>
+
+<p>Available for a full-time internship from May 2027 to April 2028.</p>
 
 <p><a href="https://foo-rq.github.io/">Portfolio</a> / <a href="mailto:ruiqinfoo@gmail.com">Email</a> / <a href="https://www.linkedin.com/in/rui-qin-foo/">LinkedIn</a></p>
 
 <a name="grapeengine"></a>
 <h2>GrapeEngine</h2>
 <p><sub>Team project / Technical lead / C++, Dear ImGui, CMake</sub></p>
-<p>A C++ game engine and editor built for <em>Echoes Below</em>. I built the memory-pool allocator and worked on resource caching, entity/component editing, prefabs, selection, copy/paste and undo.</p>
+<p>A C++ game engine and editor built for <em>Echoes Below</em>. I wrote the <a href="https://github.com/Chaotic-Grapes/GrapeEngine/commit/a65074e74e64c07223720860147a6c02a2d38a3e">memory allocator</a> and worked on resource caching, prefabs, object selection and undo in the level editor.</p>
 <p><a href="https://foo-rq.github.io/grapeengine.html"><img src="assets/grapeengine-editor.png" width="480" alt="GrapeEngine editor with an Echoes Below test level. Open project details."></a></p>
 <p><a href="https://foo-rq.github.io/grapeengine.html">Project details</a> / <a href="https://github.com/Chaotic-Grapes/GrapeEngine">Source</a> / <a href="https://foo-rq.github.io/assets/grapeengine-editor-demo.mp4">Editor video</a></p>
 
 <a name="coin-rush"></a>
 <h2>Coin Rush</h2>
 <p><sub>Team project / C, Cyclone DDS, OpenSSL</sub></p>
-<p>A multiplayer game for two to five players: catch coins, dodge bombs and settle a tie with another round. I worked on DDS networking and security, match progression and Linux performance analysis.</p>
+<p>Two to five players compete to catch coins and dodge bombs. I worked on DDS networking and security, match progression and performance profiling with Linux perf. I also wrote <a href="https://github.com/jingwen121/LLPAssignment/commit/afdb81fafb0126cf1d1d798f004520f13320f15d">tests for disconnects and server restarts</a>.</p>
 <p><a href="https://foo-rq.github.io/coin-rush.html"><img src="assets/coin-rush-wide.png" width="480" alt="Coin Rush menu with create-room and join-room controls."></a></p>
 <p><a href="https://foo-rq.github.io/coin-rush.html">Project details</a> / <a href="https://github.com/jingwen121/LLPAssignment">Source</a></p>
 
-<a name="assetwise"></a>
-<h2>Assetwise</h2>
-<p><sub>Independent project / Python, FastAPI, SQLite, JavaScript</sub></p>
-<p>A portfolio analysis app for comparing allocations, overlapping fund holdings and estimated risk and growth. I built the interface, Python/FastAPI backend and SQLite storage, including revision checks that protect newer edits from stale saves.</p>
-<p><a href="https://foo-rq.github.io/assetwise.html"><img src="assets/assetwise-wide.png" width="480" alt="Assetwise allocations and analysis. Open project details."></a></p>
-<p><a href="https://foo-rq.github.io/assetwise.html">Project details</a> / <a href="https://github.com/foo-rq/assetwise">Source</a> / <a href="https://assetwise-demo.onrender.com/">Open live app</a></p>
+<a name="image-resizer"></a>
+<h2>Image Resizer</h2>
+<p><sub>Team project / C++, OpenCV, CMake</sub></p>
+<p>Our resizer shrinks images by removing paths of pixels called seams. I <a href="https://github.com/Isaacxavierlee/Team-T02-CSD3131-CSD3130/commit/551452743d70697d7fbd405dc2ce24ff016520e1">fixed a bug in the graph cut algorithm</a> and tested it against an exhaustive search on 300 small grids in both directions.</p>
+<p><a href="https://foo-rq.github.io/image-resizer.html"><img src="assets/resize-comparison.png" width="480" alt="Original image, resized versions and the seams removed by three algorithms."></a></p>
+<p><a href="https://foo-rq.github.io/image-resizer.html">Project details</a> / <a href="https://github.com/Isaacxavierlee/Team-T02-CSD3131-CSD3130">Source</a></p>
 
-<a name="spatia"></a>
-<h2>Spatia</h2>
-<p><sub>Team project, ongoing / TypeScript, C#, PostgreSQL</sub></p>
-<p>A platform where students build interactive 3D exhibitions and share them with selected viewers. I worked on how exhibits are saved and recovered and who can view them after publication.</p>
-<p><a href="https://foo-rq.github.io/spatia.html"><img src="assets/spatia-wide.png" width="480" alt="Spatia’s team editor with a local sample exhibition."></a></p>
-<p><a href="https://foo-rq.github.io/spatia.html">Project details</a></p>
-
-<a name="tradingsystem"></a>
-<h2>TradingSystem</h2>
-<p><sub>Team project / C++, Winsock, SQLite</sub></p>
-<p>A simulated trading platform with a C++ server and web interface. I added concurrent client handling, atomic trade settlement and persisted order sequencing so price-time priority survives a restart.</p>
-<p><a href="https://foo-rq.github.io/trading-system.html"><img src="assets/trading-wide.png" width="480" alt="TradingSystem’s team interface with simulated prices."></a></p>
-<p><a href="https://foo-rq.github.io/trading-system.html">Project details</a></p>
-
-<a name="tiktok-2020"></a>
-<h2>TikTok 2020</h2>
-<p><sub>Independent project / JavaScript, HTML, CSS</sub></p>
-<p>I wasn’t on TikTok during lockdown, so I built a browser app for the videos I’d missed. I built the feed, Discover, search, archived comments and saved likes with plain JavaScript.</p>
-<p><a href="https://foo-rq.github.io/assets/tiktok-portfolio-demo.mp4"><img src="assets/tiktok-retaken.png" width="480" alt="TikTok 2020 full phone screens showing the feed, Discover and archived comments. Watch the walkthrough."></a></p>
-<p><a href="https://foo-rq.github.io/tiktok-2020.html">Project details</a> / <a href="https://github.com/foo-rq/tiktok-2020">Source</a> / <a href="https://foo-rq.github.io/tiktok-2020/">Open live app</a> / <a href="https://foo-rq.github.io/assets/tiktok-portfolio-demo.mp4">Video walkthrough</a></p>
+<h2>Languages and tools</h2>
+<p><strong>Languages:</strong> C, C++, Python and SQL<br>
+<strong>Tools:</strong> Git, GitHub Actions, Bash, WSL, GCC, Make, CMake, CTest, GDB, ASan, UBSan, Linux perf and Jira</p>
 
 <hr>
-<p><a href="mailto:ruiqinfoo@gmail.com">Get in touch</a></p>
+<p><a href="https://foo-rq.github.io/#more">More projects</a> / <a href="mailto:ruiqinfoo@gmail.com">Get in touch</a></p>
