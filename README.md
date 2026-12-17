@@ -30,7 +30,7 @@
 <p><a href="https://foo-rq.github.io/image-resizer.html">Project details</a> / <a href="https://github.com/Isaacxavierlee/Team-T02-CSD3131-CSD3130">Source</a></p>
 
 <h2>Languages and tools</h2>
-<p><strong>Languages:</strong> C, C++, Python and SQL<br>
+<p><strong>Languages:</strong> C, C++, Python, SQL and x86-64 Assembly<br>
 <strong>Tools:</strong> Git, GitHub Actions, Bash, WSL, GCC, Make, CMake, CTest, GDB, ASan, UBSan, Linux perf and Jira</p>
 
 <hr>
